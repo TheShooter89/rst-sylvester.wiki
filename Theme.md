@@ -1,6 +1,6 @@
 reference for custom theme used in the application
 
-### Fonts
+## Fonts
 theme uses fonts from [Google Fonts](https://fonts.google.com) repository
 
 | font-family  | level | usage | font page |
